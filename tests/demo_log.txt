@@ -1,0 +1,5 @@
+loaded
+processed=[{:label=>"群组「单角圆角层板 600×400×18 R80」", :convex=>4, :concave=>0, :filleted=>1, :corners=>[0], :segments=>16}] skipped=[]
+write_image=true exists=true size=23266
+save=true exists=true
+DONE

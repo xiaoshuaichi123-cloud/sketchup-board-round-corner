@@ -1,0 +1,15 @@
+# 本机 / 编辑器 / 工具临时文件
+.workbuddy/
+*.miora
+tests/_installed_backup/
+__pycache__/
+*.pyc
+Thumbs.db
+.DS_Store
+
+# 旧版安装包（v1.0.0–v1.2.2 已废弃，仓库只保留当前版本）
+BoardRoundCorner_v1.0.0.rbz
+BoardRoundCorner_v1.1.0.rbz
+BoardRoundCorner_v1.2.0.rbz
+BoardRoundCorner_v1.2.1.rbz
+BoardRoundCorner_v1.2.2.rbz
